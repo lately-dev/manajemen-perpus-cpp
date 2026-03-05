@@ -1,0 +1,23 @@
+# depslib dependency file v1.0
+1763788387 source:d:\telkom university\semester 3\struktur data\tubes\tubes\source.cpp
+	<iostream>
+	"header.h"
+
+1763787737 d:\telkom university\semester 3\struktur data\tubes\tubes\header.h
+
+1763788653 source:d:\telkom university\semester 3\struktur data\tubes\tubes\main.cpp
+	<iostream>
+	"header.h"
+
+1767353317 source:c:\users\lenovo\desktop\devs\struktur data (sem 3)\tubes\main.cpp
+	<iostream>
+	<windows.h>
+	<cstdlib>
+	"header.h"
+
+1767354232 c:\users\lenovo\desktop\devs\struktur data (sem 3)\tubes\header.h
+
+1767353450 source:c:\users\lenovo\desktop\devs\struktur data (sem 3)\tubes\source.cpp
+	<iostream>
+	"header.h"
+
